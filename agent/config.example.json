@@ -1,0 +1,11 @@
+{
+  "root": "fatora_v2",
+  "eta": {
+    "identityUrl": "ضع هنا عنوان خدمة الدخول (Identity) من بوابة ETA — بيئة تجريبية الأول",
+    "apiUrl": "ضع هنا عنوان خدمة الفواتير (API) من بوابة ETA",
+    "clientId": "",
+    "clientSecret": ""
+  },
+  "signer": { "thumbprint": "بصمة شهادة التوقيع (من مخزن شهادات ويندوز بعد توصيل التوكن)" },
+  "pollSeconds": 60
+}

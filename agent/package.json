@@ -1,0 +1,15 @@
+{
+  "name": "sayedy-eta-agent",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node agent.ts",
+    "dry": "node agent.ts --dry",
+    "check": "node agent.ts --check",
+    "certs": "powershell -NoProfile -ExecutionPolicy Bypass -File list-certs.ps1",
+    "test": "node --test test/agent.test.ts"
+  },
+  "dependencies": {
+    "firebase": "^13.5.1"
+  }
+}
